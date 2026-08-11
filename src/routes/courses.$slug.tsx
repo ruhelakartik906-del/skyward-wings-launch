@@ -20,7 +20,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { CTASection } from "@/components/site/CTASection";
-import { getCourse } from "@/data/courses";
+import { getCourse, type Course } from "@/data/courses";
 import { site, telLink } from "@/data/site";
 
 export const Route = createFileRoute("/courses/$slug")({
@@ -80,7 +80,7 @@ function CourseNotFound() {
 }
 
 function CourseDetail() {
-  const { course } = Route.useLoaderData();
+  const { course } = Route.useLoaderData() as { course: Course };
 
   const facts = [
     { Icon: Clock, label: "Duration", value: course.duration },

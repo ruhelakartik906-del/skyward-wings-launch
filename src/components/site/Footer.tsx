@@ -97,6 +97,9 @@ export function Footer() {
         <div className="text-navy-foreground/60 mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Cloud Wing Aviation. All Rights Reserved.</p>
           <div className="flex gap-6">
+            <Link to="/rules-and-regulations" className="hover:text-sky">
+              Rules &amp; Regulations
+            </Link>
             <Link to="/privacy-policy" className="hover:text-sky">
               Privacy Policy
             </Link>
