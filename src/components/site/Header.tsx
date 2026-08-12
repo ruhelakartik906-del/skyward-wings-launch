@@ -27,7 +27,7 @@ export function Header() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
         scrolled
-          ? "border-b border-white/10 bg-[oklch(0.19_0.052_261_/_0.88)] backdrop-blur-xl"
+          ? "border-b border-white/10 bg-[oklch(from_#24000f_l_c_h_/_0.9)] backdrop-blur-xl"
           : "bg-transparent",
       )}
     >
@@ -94,7 +94,7 @@ export function Header() {
 
       <div
         className={cn(
-          "overflow-hidden border-t border-white/10 bg-[oklch(0.19_0.052_261_/_0.97)] backdrop-blur-xl transition-[max-height,opacity] duration-300 lg:hidden",
+          "overflow-hidden border-t border-white/10 bg-[#24000f] backdrop-blur-xl transition-[max-height,opacity] duration-300 lg:hidden",
           open ? "max-h-[32rem] opacity-100" : "max-h-0 opacity-0",
         )}
       >
