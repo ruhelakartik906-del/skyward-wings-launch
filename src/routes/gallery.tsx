@@ -5,12 +5,12 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Reveal";
 import { CTASection } from "@/components/site/CTASection";
 import { cn } from "@/lib/utils";
-import campus from "@/assets/gallery-campus.jpg";
-import classroom from "@/assets/gallery-classroom.jpg";
-import training from "@/assets/gallery-training.jpg";
-import students from "@/assets/gallery-students.jpg";
-import airport from "@/assets/gallery-airport.jpg";
-import activities from "@/assets/gallery-activities.jpg";
+import batch from "@/assets/cwa-batch-group.jpeg.asset.json";
+import classroom from "@/assets/cwa-classroom.jpeg.asset.json";
+import airport from "@/assets/cwa-airport-visit.jpeg.asset.json";
+import grooming from "@/assets/cwa-grooming.jpeg.asset.json";
+import hospitality from "@/assets/cwa-hospitality.jpeg.asset.json";
+import hospitalityService from "@/assets/cwa-hospitality-service.jpeg.asset.json";
 
 export const Route = createFileRoute("/gallery")({
   head: () => ({
@@ -36,15 +36,15 @@ export const Route = createFileRoute("/gallery")({
 
 /** Replace `src` values here to swap in real photographs. */
 const images = [
-  { src: campus, alt: "Cloud Wing Aviation campus building", category: "Campus", tall: false },
-  { src: classroom, alt: "Air-conditioned classroom session", category: "Classroom", tall: false },
-  { src: training, alt: "Cabin crew service training in a cabin mock-up", category: "Training", tall: true },
-  { src: students, alt: "Aviation students at the academy", category: "Students", tall: false },
-  { src: activities, alt: "Grooming and personality development session", category: "Activities", tall: true },
-  { src: airport, alt: "Students during an airport exposure visit", category: "Aviation Exposure", tall: false },
+  { src: batch.url, alt: "CloudWings Aviation batch photo with faculty", category: "Students", tall: false },
+  { src: classroom.url, alt: "Smart classroom session with trainer", category: "Classroom", tall: false },
+  { src: airport.url, alt: "Students during an airport visit", category: "Airport Visit", tall: false },
+  { src: grooming.url, alt: "Grooming, communication and confidence building sessions", category: "Grooming", tall: true },
+  { src: hospitality.url, alt: "Hospitality training across reception, housekeeping and food service", category: "Hospitality", tall: true },
+  { src: hospitalityService.url, alt: "Hospitality student during in-room dining service training", category: "Hospitality", tall: false },
 ];
 
-const categories = ["All", "Campus", "Classroom", "Training", "Students", "Activities", "Aviation Exposure"];
+const categories = ["All", "Students", "Classroom", "Airport Visit", "Grooming", "Hospitality"];
 
 function Gallery() {
   const [active, setActive] = useState("All");
@@ -63,7 +63,7 @@ function Gallery() {
       <PageHero
         breadcrumb="Gallery"
         eyebrow="Gallery"
-        title="Life At Cloud Wing Aviation"
+        title="Life At CloudWings Aviation"
         subtitle="Campus, classrooms, training sessions and student activities."
       />
 

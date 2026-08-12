@@ -17,7 +17,7 @@ import { SectionHeading } from "@/components/site/SectionHeading";
 import { Reveal } from "@/components/site/Reveal";
 import { CTASection } from "@/components/site/CTASection";
 import { facilities } from "@/data/content";
-import classroomImg from "@/assets/gallery-classroom.jpg";
+import classroomImg from "@/assets/cwa-classroom.jpeg.asset.json";
 
 const icons = [
   Wifi,
@@ -61,7 +61,7 @@ function Facilities() {
       <PageHero
         breadcrumb="Facilities"
         eyebrow="Campus"
-        title="Learn In An Environment Built For Professional Growth"
+        title="Learning Goes Beyond Classrooms"
         subtitle="Classrooms, learning resources and practical exposure that support day-to-day training."
       />
 
@@ -98,7 +98,7 @@ function Facilities() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <img
-              src={classroomImg}
+              src={classroomImg.url}
               alt="Air-conditioned classroom with projector at Cloud Wing Aviation"
               width={1200}
               height={900}

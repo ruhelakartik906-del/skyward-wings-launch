@@ -35,7 +35,7 @@ function CoursesPage() {
         breadcrumb="Courses"
         eyebrow="Our Programs"
         title="Explore Your Career Path"
-        subtitle="Industry-focused programs designed to help you take your first step toward a professional career."
+        subtitle="Industry-oriented programs designed to help you take your first step toward a professional career."
       />
 
       <section className="px-4 py-16 sm:px-6 lg:py-24">
@@ -43,10 +43,10 @@ function CoursesPage() {
           <SectionHeading
             align="center"
             eyebrow="Choose Your Program"
-            title="Four career-focused diploma programs"
+            title="Three professional career courses"
             subtitle="Each program blends classroom learning with communication, grooming and practical exposure."
           />
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {courses.map((course, i) => (
               <CourseCard key={course.slug} course={course} delay={i * 80} />
             ))}

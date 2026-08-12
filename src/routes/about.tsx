@@ -6,8 +6,8 @@ import { Reveal } from "@/components/site/Reveal";
 import { CTASection } from "@/components/site/CTASection";
 import { CountUp } from "@/components/site/CountUp";
 import { stats } from "@/data/site";
-import aboutImg from "@/assets/about-training.jpg";
-import campusImg from "@/assets/gallery-campus.jpg";
+import aboutImg from "@/assets/cwa-classroom.jpeg.asset.json";
+import campusImg from "@/assets/cwa-batch-group.jpeg.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -57,7 +57,7 @@ function About() {
         breadcrumb="About"
         eyebrow="About Us"
         title="An institute built around aviation careers"
-        subtitle="Cloud Wing Aviation is a reputable aviation institute dedicated to providing high-quality training for aspiring aviation professionals."
+        subtitle="CloudWings Aviation – An Airhostess Academy is one of India's emerging aviation training institutes, preparing students for careers in aviation, airport, hospitality and cargo industries."
       />
 
       <section className="px-4 py-16 sm:px-6 lg:py-24">
@@ -77,10 +77,10 @@ function About() {
               </p>
               <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                 {[
-                  "High-quality aviation training",
-                  "Experienced instructors",
-                  "Practical industry exposure",
-                  "Dedicated placement cell",
+                  "1000+ successfully trained students",
+                  "Industry experienced trainers",
+                  "Airport visits & live exposure",
+                  "100% Job Assistance",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3 text-sm font-semibold">
                     <span className="bg-accent text-primary grid size-7 shrink-0 place-items-center rounded-full">
@@ -95,16 +95,16 @@ function About() {
           <Reveal delay={120}>
             <div className="grid gap-4 sm:grid-cols-2">
               <img
-                src={aboutImg}
-                alt="Cabin crew trainees in uniform at the academy"
+                src={aboutImg.url}
+                alt="CloudWings Aviation students in a smart classroom with their trainer"
                 width={1200}
                 height={1408}
                 loading="lazy"
                 className="shadow-soft aspect-[3/4] w-full rounded-3xl object-cover"
               />
               <img
-                src={campusImg}
-                alt="Cloud Wing Aviation campus building"
+                src={campusImg.url}
+                alt="CloudWings Aviation batch photo with faculty"
                 width={1200}
                 height={900}
                 loading="lazy"

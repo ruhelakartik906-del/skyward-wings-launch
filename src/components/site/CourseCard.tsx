@@ -56,32 +56,24 @@ function CourseGlyph({ slug }: { slug: string }) {
   return (
     <span className="from-navy to-primary shadow-soft grid size-14 place-items-center rounded-2xl bg-gradient-to-br">
       <svg viewBox="0 0 24 24" className="size-7 fill-none stroke-white stroke-[1.6]">
-        {slug === "air-hostess-cabin-crew" ? (
+        {slug === "cabin-crew" ? (
           <path
-            d={illustrations[slug]}
+            d={illustrations["air-hostess-cabin-crew"]}
             strokeLinejoin="round"
             className="fill-white/15"
           />
         ) : null}
-        {slug === "airport-management-ground-services" ? (
+        {slug === "airport-ground-staff" ? (
           <>
             <path d="M3 20h18" strokeLinecap="round" />
             <path d="M5 20V9l7-4 7 4v11" strokeLinejoin="round" className="fill-white/15" />
             <path d="M10 20v-5h4v5" strokeLinejoin="round" />
           </>
         ) : null}
-        {slug === "hospitality-management" ? (
+        {slug === "hospitality-cargo-management" ? (
           <>
-            <path d="M3 20h18" strokeLinecap="round" />
-            <path d="M4 20v-7h16v7" strokeLinejoin="round" className="fill-white/15" />
-            <path d="M7 13V8h10v5" strokeLinejoin="round" />
-            <path d="M12 4v4" strokeLinecap="round" />
-          </>
-        ) : null}
-        {slug === "retail-management" ? (
-          <>
-            <path d="M5 8h14l-1 12H6L5 8z" strokeLinejoin="round" className="fill-white/15" />
-            <path d="M9 8a3 3 0 0 1 6 0" strokeLinecap="round" />
+            <path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z" strokeLinejoin="round" className="fill-white/15" />
+            <path d="M3 8.5 12 13l9-4.5M12 13v7" strokeLinejoin="round" />
           </>
         ) : null}
       </svg>

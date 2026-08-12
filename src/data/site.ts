@@ -40,8 +40,8 @@ export const navLinks = [
 ] as const;
 
 export const stats = [
-  { value: 1400, suffix: "+", label: "Students" },
-  { value: 25, suffix: "+", label: "Years Experience" },
-  { value: 117, suffix: "+", label: "Staff" },
-  { value: 23, suffix: "", label: "Awards" },
+  { value: 1000, suffix: "+", label: "Students Trained" },
+  { value: 100, suffix: "%", label: "Job Assistance" },
+  { value: 3, suffix: "", label: "Career Courses" },
+  { value: 12, suffix: "+", label: "Facilities & Labs" },
 ] as const;
