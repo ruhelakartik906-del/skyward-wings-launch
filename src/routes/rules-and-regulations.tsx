@@ -12,16 +12,16 @@ import { CTASection } from "@/components/site/CTASection";
 export const Route = createFileRoute("/rules-and-regulations")({
   head: () => ({
     meta: [
-      { title: "Rules & Regulations | Cloud Wing Aviation" },
+      { title: "Rules & Regulations | CloudWings Aviation" },
       {
         name: "description",
         content:
-          "Academy rules covering safety, attendance, code of conduct, uniform and grooming, performance, facilities and fees at Cloud Wing Aviation.",
+          "Academy rules covering safety, attendance, code of conduct, uniform and grooming, performance, facilities and fees at CloudWings Aviation.",
       },
-      { property: "og:title", content: "Rules & Regulations | Cloud Wing Aviation" },
+      { property: "og:title", content: "Rules & Regulations | CloudWings Aviation" },
       {
         property: "og:description",
-        content: "Student rules and regulations followed at Cloud Wing Aviation.",
+        content: "Student rules and regulations followed at CloudWings Aviation.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/rules-and-regulations" },

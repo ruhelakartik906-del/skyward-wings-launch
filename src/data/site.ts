@@ -1,9 +1,9 @@
 export const site = {
-  name: "Cloud Wing Aviation",
+  name: "CloudWings Aviation",
   tagline: "An Airhostess Academy",
   positioning: "Aviation & Hospitality Training Institute",
   description:
-    "Cloud Wing Aviation is an aviation and hospitality training institute in Pilkhuwa (Hapur), Uttar Pradesh, offering industry-focused programs in cabin crew, airport management, hospitality and retail.",
+    "CloudWings Aviation is an aviation and hospitality training institute in Pilkhuwa (Hapur), Uttar Pradesh, offering industry-focused programs in cabin crew, airport management, hospitality and retail.",
   address: {
     lines: [
       "Green Park Colony, Pillar-131, NH-9",
@@ -19,7 +19,7 @@ export const site = {
   /** Change this single value to update every WhatsApp link on the site. */
   whatsappNumber: "919958009868",
   whatsappMessage:
-    "Hello Cloud Wing Aviation, I would like to know more about your courses and admission process.",
+    "Hello CloudWings Aviation, I would like to know more about your courses and admission process.",
 } as const;
 
 export const whatsappLink = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
@@ -40,8 +40,8 @@ export const navLinks = [
 ] as const;
 
 export const stats = [
-  { value: 1400, suffix: "+", label: "Students" },
-  { value: 25, suffix: "+", label: "Years Experience" },
-  { value: 117, suffix: "+", label: "Staff" },
-  { value: 23, suffix: "", label: "Awards" },
+  { value: 1000, suffix: "+", label: "Students Trained" },
+  { value: 100, suffix: "%", label: "Job Assistance" },
+  { value: 3, suffix: "", label: "Career Courses" },
+  { value: 12, suffix: "+", label: "Facilities & Labs" },
 ] as const;

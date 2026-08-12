@@ -13,7 +13,7 @@ export function Footer() {
             <span className="inline-grid place-items-center rounded-xl bg-white p-2">
               <img
                 src={logo.url}
-                alt="Cloud Wing Aviation logo"
+                alt="CloudWings Aviation logo"
                 width={160}
                 height={74}
                 loading="lazy"
@@ -21,7 +21,7 @@ export function Footer() {
               />
             </span>
             <p className="text-navy-foreground/70 mt-5 max-w-sm text-sm leading-relaxed">
-              Cloud Wing Aviation is an aviation and hospitality training institute preparing
+              CloudWings Aviation is an aviation and hospitality training institute preparing
               students for professional careers across cabin crew, airport operations, hospitality
               and retail.
             </p>
@@ -95,7 +95,7 @@ export function Footer() {
         </div>
 
         <div className="text-navy-foreground/60 mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Cloud Wing Aviation. All Rights Reserved.</p>
+          <p>© 2026 CloudWings Aviation. All Rights Reserved.</p>
           <div className="flex gap-6">
             <Link to="/rules-and-regulations" className="hover:text-sky">
               Rules &amp; Regulations

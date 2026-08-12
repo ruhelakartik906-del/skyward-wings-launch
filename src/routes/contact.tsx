@@ -9,16 +9,16 @@ import { site, telLink, whatsappLink } from "@/data/site";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us | Cloud Wing Aviation, Pilkhuwa Hapur" },
+      { title: "Contact Us | CloudWings Aviation, Pilkhuwa Hapur" },
       {
         name: "description",
         content:
-          "Contact Cloud Wing Aviation, Green Park Colony, NH-9, Pilkhuwa (Hapur), Uttar Pradesh. Call +91 99580 09868 or send a course enquiry online.",
+          "Contact CloudWings Aviation, Green Park Colony, NH-9, Pilkhuwa (Hapur), Uttar Pradesh. Call +91 99580 09868 or send a course enquiry online.",
       },
-      { property: "og:title", content: "Contact Cloud Wing Aviation" },
+      { property: "og:title", content: "Contact CloudWings Aviation" },
       {
         property: "og:description",
-        content: "Address, phone, email and enquiry form for Cloud Wing Aviation, Hapur.",
+        content: "Address, phone, email and enquiry form for CloudWings Aviation, Hapur.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/contact" },
@@ -104,7 +104,7 @@ function Contact() {
         <Reveal className="mx-auto max-w-6xl">
           <div className="shadow-soft overflow-hidden rounded-3xl border border-border">
             <iframe
-              title="Cloud Wing Aviation location map"
+              title="CloudWings Aviation location map"
               src={`https://www.google.com/maps?q=${encodeURIComponent(site.address.mapQuery)}&output=embed`}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

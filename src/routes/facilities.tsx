@@ -17,7 +17,7 @@ import { SectionHeading } from "@/components/site/SectionHeading";
 import { Reveal } from "@/components/site/Reveal";
 import { CTASection } from "@/components/site/CTASection";
 import { facilities } from "@/data/content";
-import classroomImg from "@/assets/gallery-classroom.jpg";
+import classroomImg from "@/assets/cwa-classroom.jpeg.asset.json";
 
 const icons = [
   Wifi,
@@ -36,13 +36,13 @@ const icons = [
 export const Route = createFileRoute("/facilities")({
   head: () => ({
     meta: [
-      { title: "Campus Facilities | Cloud Wing Aviation, Hapur" },
+      { title: "Campus Facilities | CloudWings Aviation, Hapur" },
       {
         name: "description",
         content:
           "Wi-Fi campus, air-conditioned classrooms, audio-visual aids, reference library, placement cell, airport visits, flying experience and swimming classes.",
       },
-      { property: "og:title", content: "Facilities | Cloud Wing Aviation" },
+      { property: "og:title", content: "Facilities | CloudWings Aviation" },
       {
         property: "og:description",
         content: "A training environment built for professional growth.",
@@ -61,7 +61,7 @@ function Facilities() {
       <PageHero
         breadcrumb="Facilities"
         eyebrow="Campus"
-        title="Learn In An Environment Built For Professional Growth"
+        title="Learning Goes Beyond Classrooms"
         subtitle="Classrooms, learning resources and practical exposure that support day-to-day training."
       />
 
@@ -98,8 +98,8 @@ function Facilities() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <img
-              src={classroomImg}
-              alt="Air-conditioned classroom with projector at Cloud Wing Aviation"
+              src={classroomImg.url}
+              alt="Air-conditioned classroom with projector at CloudWings Aviation"
               width={1200}
               height={900}
               loading="lazy"

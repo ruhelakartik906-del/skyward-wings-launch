@@ -8,13 +8,13 @@ import { site, telLink } from "@/data/site";
 export const Route = createFileRoute("/apply")({
   head: () => ({
     meta: [
-      { title: "Apply Now | Admission Enquiry — Cloud Wing Aviation" },
+      { title: "Apply Now | Admission Enquiry — CloudWings Aviation" },
       {
         name: "description",
         content:
-          "Submit an admission enquiry for cabin crew, airport management, hospitality or retail programs at Cloud Wing Aviation, Pilkhuwa (Hapur).",
+          "Submit an admission enquiry for cabin crew, airport management, hospitality or retail programs at CloudWings Aviation, Pilkhuwa (Hapur).",
       },
-      { property: "og:title", content: "Apply Now | Cloud Wing Aviation" },
+      { property: "og:title", content: "Apply Now | CloudWings Aviation" },
       {
         property: "og:description",
         content: "Take the first step toward your aviation career — submit an admission enquiry.",

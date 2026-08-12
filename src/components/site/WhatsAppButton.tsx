@@ -6,7 +6,7 @@ export function WhatsAppButton() {
       href={whatsappLink}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Cloud Wing Aviation on WhatsApp"
+      aria-label="Chat with CloudWings Aviation on WhatsApp"
       className="fixed right-4 bottom-4 z-40 grid size-14 place-items-center rounded-full bg-[#25D366] shadow-lift transition-transform duration-200 hover:scale-105 sm:right-6 sm:bottom-6"
     >
       <span className="absolute inset-0 animate-ping rounded-full bg-[#25D366]/40 [animation-duration:2.4s]" />
