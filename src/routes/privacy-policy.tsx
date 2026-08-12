@@ -5,13 +5,13 @@ import { site } from "@/data/site";
 export const Route = createFileRoute("/privacy-policy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy | Cloud Wing Aviation" },
+      { title: "Privacy Policy | CloudWings Aviation" },
       {
         name: "description",
         content:
-          "How Cloud Wing Aviation collects, uses and protects the information you share through enquiry and admission forms.",
+          "How CloudWings Aviation collects, uses and protects the information you share through enquiry and admission forms.",
       },
-      { property: "og:title", content: "Privacy Policy | Cloud Wing Aviation" },
+      { property: "og:title", content: "Privacy Policy | CloudWings Aviation" },
       {
         property: "og:description",
         content: "Our approach to handling enquiry and admission information.",

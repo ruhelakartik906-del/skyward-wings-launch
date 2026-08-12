@@ -5,16 +5,16 @@ import { site } from "@/data/site";
 export const Route = createFileRoute("/terms-and-conditions")({
   head: () => ({
     meta: [
-      { title: "Terms & Conditions | Cloud Wing Aviation" },
+      { title: "Terms & Conditions | CloudWings Aviation" },
       {
         name: "description",
         content:
-          "Terms governing the use of the Cloud Wing Aviation website, course information, enquiries and admissions.",
+          "Terms governing the use of the CloudWings Aviation website, course information, enquiries and admissions.",
       },
-      { property: "og:title", content: "Terms & Conditions | Cloud Wing Aviation" },
+      { property: "og:title", content: "Terms & Conditions | CloudWings Aviation" },
       {
         property: "og:description",
-        content: "Website and admission enquiry terms for Cloud Wing Aviation.",
+        content: "Website and admission enquiry terms for CloudWings Aviation.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/terms-and-conditions" },

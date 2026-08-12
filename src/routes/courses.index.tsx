@@ -8,17 +8,17 @@ import { courses } from "@/data/courses";
 export const Route = createFileRoute("/courses/")({
   head: () => ({
     meta: [
-      { title: "Aviation & Hospitality Courses | Cloud Wing Aviation" },
+      { title: "Aviation & Hospitality Courses | CloudWings Aviation" },
       {
         name: "description",
         content:
           "Diploma programs in air hostess & cabin crew services, airport management & ground services, hospitality management and retail management in Hapur.",
       },
-      { property: "og:title", content: "Courses | Cloud Wing Aviation" },
+      { property: "og:title", content: "Courses | CloudWings Aviation" },
       {
         property: "og:description",
         content:
-          "Explore cabin crew, airport management, hospitality and retail diploma programs at Cloud Wing Aviation.",
+          "Explore cabin crew, airport management, hospitality and retail diploma programs at CloudWings Aviation.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/courses" },

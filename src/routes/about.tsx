@@ -12,13 +12,13 @@ import campusImg from "@/assets/cwa-batch-group.jpeg.asset.json";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us | Cloud Wing Aviation, Pilkhuwa Hapur" },
+      { title: "About Us | CloudWings Aviation, Pilkhuwa Hapur" },
       {
         name: "description",
         content:
-          "Learn about Cloud Wing Aviation, an aviation and hospitality training institute in Pilkhuwa (Hapur) focused on practical, industry-ready training.",
+          "Learn about CloudWings Aviation, an aviation and hospitality training institute in Pilkhuwa (Hapur) focused on practical, industry-ready training.",
       },
-      { property: "og:title", content: "About Cloud Wing Aviation" },
+      { property: "og:title", content: "About CloudWings Aviation" },
       {
         property: "og:description",
         content:

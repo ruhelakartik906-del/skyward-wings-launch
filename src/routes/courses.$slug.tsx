@@ -36,9 +36,9 @@ export const Route = createFileRoute("/courses/$slug")({
     const { course } = loaderData;
     return {
       meta: [
-        { title: `${course.title} | Cloud Wing Aviation` },
+        { title: `${course.title} | CloudWings Aviation` },
         { name: "description", content: course.description.slice(0, 155) },
-        { property: "og:title", content: `${course.title} | Cloud Wing Aviation` },
+        { property: "og:title", content: `${course.title} | CloudWings Aviation` },
         { property: "og:description", content: course.description.slice(0, 155) },
         { property: "og:type", content: "article" },
         { property: "og:url", content: `/courses/${course.slug}` },
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/courses/$slug")({
             description: course.description,
             provider: {
               "@type": "EducationalOrganization",
-              name: "Cloud Wing Aviation",
+              name: "CloudWings Aviation",
             },
           }),
         },

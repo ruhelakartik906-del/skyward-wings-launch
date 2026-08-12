@@ -10,13 +10,13 @@ import { courses } from "@/data/courses";
 export const Route = createFileRoute("/eligibility")({
   head: () => ({
     meta: [
-      { title: "Course Eligibility | Cloud Wing Aviation, Hapur" },
+      { title: "Course Eligibility | CloudWings Aviation, Hapur" },
       {
         name: "description",
         content:
-          "Check age, academic and course-wise eligibility for cabin crew, airport management, hospitality and retail programs at Cloud Wing Aviation.",
+          "Check age, academic and course-wise eligibility for cabin crew, airport management, hospitality and retail programs at CloudWings Aviation.",
       },
-      { property: "og:title", content: "Eligibility | Cloud Wing Aviation" },
+      { property: "og:title", content: "Eligibility | CloudWings Aviation" },
       {
         property: "og:description",
         content: "Course-wise eligibility criteria for aviation and hospitality programs.",

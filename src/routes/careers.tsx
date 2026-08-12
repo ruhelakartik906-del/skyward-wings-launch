@@ -11,13 +11,13 @@ import { courses } from "@/data/courses";
 export const Route = createFileRoute("/careers")({
   head: () => ({
     meta: [
-      { title: "Career Opportunities in Aviation | Cloud Wing Aviation" },
+      { title: "Career Opportunities in Aviation | CloudWings Aviation" },
       {
         name: "description",
         content:
           "Explore career paths after aviation training: cabin crew, airport ground staff, airport operations, hospitality, retail and customer service roles.",
       },
-      { property: "og:title", content: "Career Opportunities | Cloud Wing Aviation" },
+      { property: "og:title", content: "Career Opportunities | CloudWings Aviation" },
       {
         property: "og:description",
         content: "Where an aviation and hospitality training program can take your career.",
@@ -37,7 +37,7 @@ function Careers() {
         breadcrumb="Careers"
         eyebrow="Career Opportunities"
         title="Where Can Your Career Take You?"
-        subtitle="Training at Cloud Wing Aviation prepares students for customer-facing roles across airlines, airports, hospitality and organised retail."
+        subtitle="Training at CloudWings Aviation prepares students for customer-facing roles across airlines, airports, hospitality and organised retail."
       />
 
       <section className="px-4 py-16 sm:px-6 lg:py-24">

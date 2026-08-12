@@ -41,7 +41,7 @@ export function Header() {
           <span className="grid shrink-0 place-items-center rounded-xl bg-white p-1.5">
             <img
               src={logo.url}
-              alt="Cloud Wing Aviation logo"
+              alt="CloudWings Aviation logo"
               width={120}
               height={56}
               className={cn("w-auto transition-all", scrolled ? "h-7" : "h-8")}
@@ -49,7 +49,7 @@ export function Header() {
           </span>
           <span className="hidden min-w-0 flex-col leading-tight sm:flex">
             <span className="text-navy-foreground truncate text-sm font-extrabold tracking-tight">
-              Cloud Wing Aviation
+              CloudWings Aviation
             </span>
             <span className="text-sky/80 truncate text-[10px] font-semibold tracking-[0.18em] uppercase">
               Airhostess Academy

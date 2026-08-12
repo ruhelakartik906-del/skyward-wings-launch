@@ -81,14 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Cloud Wing Aviation | Aviation & Hospitality Training Institute" },
+      { title: "CloudWings Aviation | Aviation & Hospitality Training Institute" },
       {
         name: "description",
         content:
           "Aviation and hospitality training institute in Pilkhuwa (Hapur), Uttar Pradesh — cabin crew, airport management, hospitality and retail programs.",
       },
-      { name: "author", content: "Cloud Wing Aviation" },
-      { property: "og:site_name", content: "Cloud Wing Aviation" },
+      { name: "author", content: "CloudWings Aviation" },
+      { property: "og:site_name", content: "CloudWings Aviation" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },

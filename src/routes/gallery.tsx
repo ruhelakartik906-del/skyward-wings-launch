@@ -15,16 +15,16 @@ import hospitalityService from "@/assets/cwa-hospitality-service.jpeg.asset.json
 export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
-      { title: "Gallery | Cloud Wing Aviation, Pilkhuwa Hapur" },
+      { title: "Gallery | CloudWings Aviation, Pilkhuwa Hapur" },
       {
         name: "description",
         content:
-          "Photos of the Cloud Wing Aviation campus, classrooms, cabin crew training sessions, students, activities and aviation exposure visits.",
+          "Photos of the CloudWings Aviation campus, classrooms, cabin crew training sessions, students, activities and aviation exposure visits.",
       },
-      { property: "og:title", content: "Gallery | Cloud Wing Aviation" },
+      { property: "og:title", content: "Gallery | CloudWings Aviation" },
       {
         property: "og:description",
-        content: "A look inside campus life and training at Cloud Wing Aviation.",
+        content: "A look inside campus life and training at CloudWings Aviation.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/gallery" },
